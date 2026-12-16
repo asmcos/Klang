@@ -13,7 +13,9 @@ Klang 是一门**股票 K 线编程语言**，专注快捷的股票筛选与公�
 
 agent 会自动调用 Klang 完成行情扫描、公式计算，并把结果整理好交给你。这套流程已在 **WorkBuddy** 中测试通过。
 
-任何问题欢迎访问[问答社区](https://forum.klang.org.cn)
+任何问题欢迎访问[问答社区](https://forum.klang.org.cn)，也欢迎加入 QQ 群交流（群号：1036056538）：
+
+<img src="qq-group.png" alt="Klang QQ 群二维码" width="280">
 
 ## 核心逻辑
 
